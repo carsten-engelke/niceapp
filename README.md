@@ -25,7 +25,7 @@ pipx install cookiecutter
 Generate a new project from this template:
 
 ```bash
-cookiecutter https://github.com/carstenengelke/niceapp
+cookiecutter https://github.com/carsten-engelke/niceapp
 ```
 
 Or if you have this repository locally:
